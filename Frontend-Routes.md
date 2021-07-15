@@ -1,6 +1,8 @@
-# /index (Users should be able to scroll through a list of nearby / recommended restaurants
+# /index 
+Users should be able to scroll through a list of nearby / recommended restaurants
 
-# /restaurants (Users should be able to see descriptions and reviews of restaurants)
+# /restaurants 
+Users should be able to see descriptions and reviews of restaurants
 * /reviews (Users should be able to read, edit, update, delete reviews)
 
 # /users (Users should be able to see their profile with option to edit)
