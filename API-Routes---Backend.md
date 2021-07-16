@@ -5,7 +5,7 @@
 * /reviews (GET, PUT, POST, DELETE)
 * /favorites (GET, POST, DELETE)
 
-# /restaurants (GET, PUT, POST, DELETE)
+# /date-locations (GET, PUT, POST, DELETE)
 * /reviews (GET, PUT, POST, DELETE)
 
-# /foodtypes (GET)
+# /datetypes (GET)
