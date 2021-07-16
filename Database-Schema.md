@@ -40,7 +40,7 @@
 | user_id | int | not null, foreign key |
 | title | string | not null |
 | body | string | not null |
-| body | int | not null |
+| rating | int | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
