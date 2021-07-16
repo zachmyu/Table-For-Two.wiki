@@ -1,4 +1,4 @@
-![Database Schema](https://i.ibb.co/56Bqshf/Screen-Shot-2021-07-14-at-6-49-09-PM.png)
+![Database Schema](https://i.ibb.co/VJGXkFz/Screen-Shot-2021-07-16-at-11-01-29-AM.png)
 
 ## Users
 
