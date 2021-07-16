@@ -22,21 +22,21 @@
 |------------|----------|---------| 
 | id | integer | not null, primary key |
 | user_id | int | not null, foreign key |
-| restaurant_id | int | not null, foreign key |
-| reservation_date | date | not null |
-| reservation_time | date time | not null |
+| date_location_id | int | not null, foreign key |
+| date_location_date | date | not null |
+| date_location_time | date time | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
 * `userId` references `Users` table
-* `restaurant_id` references `Restaurants` table
+* `date_location_id` references `Date_locations` table
 
 ## Reviews
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| restaurant_id | int | not null, foreign key |
+| date_location_id | int | not null, foreign key |
 | user_id | int | not null, foreign key |
 | title | string | not null |
 | body | string | not null |
@@ -45,14 +45,14 @@
 | updatedAt | timestamp | not null |
 
 * `userId` references `Users` table
-* `restaurant_id` references `Restaurants` table
+* `date_location_id` references `Date_locations` table
 
-## Restaurants
+## Date_locations
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| food_type | integer | not null, foreign key |
+| date_type | integer | not null, foreign key |
 | price | integer | not null |
 | bio | text | not null |
 | image | string | not null |
@@ -63,7 +63,7 @@
 | zip | string | not null |
 | time | string | not null |
 
-* `food_type` references `FoodTypes` table
+* `date_type` references `Date_types` table
 
 ## Favorites
 
@@ -71,12 +71,12 @@
 |------------|----------|---------| 
 | id | integer | not null, primary key |
 | user_id | int | not null, foreign key |
-| restaurant_id | int | not null, foreign key |
+| date_location_id | int | not null, foreign key |
 
 * `userId` references `Users` table
-* `restaurant_id` references `Restaurants` table
+* `date_location_id` references `Date_locations` table
 
-## FoodTypes
+## Date_types
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
