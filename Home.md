@@ -1,7 +1,11 @@
 # Welcome to the Python-Group wiki!
 
+{Date Project} is an app designed to provide good ideas and easy reservations for romantic partners. 
+
+***
+
 Features:
-Create and search date locations
+Create and search dating venues
 Reservations
 
 Possible Features:
