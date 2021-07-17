@@ -9,11 +9,9 @@
 | last_name| string | not null |
 | username| string | not null |
 | profile_img_url| string | |
-| venue_id| integer | foreign key |
 | email | string | unique, not null, indexed |
 | hashedPassword | string.binary | not null |
 
-* `venue_id` references `Venues` table
 * index on `email, unique: true`
 
 ## Date_types
@@ -28,6 +26,7 @@
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
+| creator_id | integer | foreign key |
 | name | string | not null |
 | date_type | integer | not null, foreign key |
 | price | integer | not null |
@@ -40,6 +39,7 @@
 | zipcode | string | not null |
 | operation_hours | string | not null |
 
+* `creator_id` references `Users` table
 * `date_type` references `Date_types` table
 
 ## Reservations
