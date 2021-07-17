@@ -12,7 +12,7 @@
 * Users will be able to add venues to their list of favorites
 * Users will be able to check on a list of venues they have favorited
 
-## 4. Create and search date locations
+## 4. Create and search venues
 * Users will be able to utilize a search to find venues based on areas
 * Users will be able to search for venues based on types
 * Users will be able to submit new venues
