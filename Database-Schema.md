@@ -5,16 +5,42 @@
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| firstName | string | not null |
-| lastName | string | not null |
-| userName | string | not null |
+| first_name | string | not null |
+| last_name| string | not null |
+| username| string | not null |
+| profile_img_url| string | |
+| venue_id| integer | foreign key |
 | email | string | unique, not null, indexed |
-| profileImg | string | |
 | hashedPassword | string.binary | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
 
+* `venue_id` references `Venues` table
 * index on `email, unique: true`
+
+## Date_types
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| type | string | not null |
+
+## Venues
+
+| ColumnName | DataType | Details | 
+|------------|----------|---------| 
+| id | integer | not null, primary key |
+| name | string | not null |
+| date_type | integer | not null, foreign key |
+| price | integer | not null |
+| description | text | not null |
+| image_url | string | not null |
+| phone_number | integer | not null |
+| address | string | not null |
+| city | string | not null |
+| state | string | not null |
+| zipcode | string | not null |
+| operation_hours | string | not null |
+
+* `date_type` references `Date_types` table
 
 ## Reservations
 
@@ -22,48 +48,28 @@
 |------------|----------|---------| 
 | id | integer | not null, primary key |
 | user_id | int | not null, foreign key |
-| date_location_id | int | not null, foreign key |
-| date_location_date | date | not null |
-| date_location_time | date time | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
+| venue_id | int | not null, foreign key |
+| reservation_date | date | not null |
+| reservation_time | date time | not null |
+| party_size | integer | not null |
+| duration | integer | not null |
 
 * `userId` references `Users` table
-* `date_location_id` references `Date_locations` table
+* `venue_id` references `Venues` table
 
 ## Reviews
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| date_location_id | int | not null, foreign key |
 | user_id | int | not null, foreign key |
+| venue_id | int | not null, foreign key |
 | title | string | not null |
 | body | string | not null |
 | rating | int | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
 
-* `userId` references `Users` table
-* `date_location_id` references `Date_locations` table
-
-## Date_locations
-
-| ColumnName | DataType | Details | 
-|------------|----------|---------| 
-| id | integer | not null, primary key |
-| date_type | integer | not null, foreign key |
-| price | integer | not null |
-| bio | text | not null |
-| image | string | not null |
-| phone_number | integer | not null |
-| address | string | not null |
-| city | string | not null |
-| state | string | not null |
-| zip | string | not null |
-| time | string | not null |
-
-* `date_type` references `Date_types` table
+* `user_id` references `Users` table
+* `venue_id` references `Venues` table
 
 ## Favorites
 
@@ -71,16 +77,7 @@
 |------------|----------|---------| 
 | id | integer | not null, primary key |
 | user_id | int | not null, foreign key |
-| date_location_id | int | not null, foreign key |
+| venue_id | int | not null, foreign key |
 
-* `userId` references `Users` table
-* `date_location_id` references `Date_locations` table
-
-## Date_types
-
-| ColumnName | DataType | Details | 
-|------------|----------|---------| 
-| id | integer | not null, primary key |
-| name | string | not null |
-| type | string | not null |
-| img | string | not null |
+* `user_id` references `Users` table
+* `venue_id` references `Venues` table
